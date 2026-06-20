@@ -126,6 +126,7 @@ Codex Skills 是模块化的指令包，用来告诉 Codex 如何按你希望的
 - [competitive-ads-extractor/](./competitive-ads-extractor/) - 分析竞品广告，提取可复用的信息、问题和创意方向。
 - [datadog-logs/](./datadog-logs/) - 通过 Composio CLI 从 shell 过滤 Datadog logs，并输出 JSON 友好结果。
 - [developer-growth-analysis/](./developer-growth-analysis/) - 分析 Codex 聊天历史，识别编码习惯、成长缺口并生成个性化报告。
+- [ax-extract-workflow](https://github.com/Necmttn/ax/tree/main/skills/ax-extract-workflow) - 外部仓库：从本地 ax 会话、commit、skills 和子 agent 活动重建已交付产物的实际工作流。
 - [lead-research-assistant/](./lead-research-assistant/) - 研究潜在客户，补充 firmographic 信息和联系策略。
 - [domain-name-brainstormer/](./domain-name-brainstormer/) - 根据条件生成并检查域名候选。
 - [raffle-winner-picker/](./raffle-winner-picker/) - 用可审计日志随机抽取中奖者。
